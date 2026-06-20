@@ -1,0 +1,122 @@
+/* Frame 1 */
+
+position: relative;
+width: 320px;
+height: 399px;
+
+background: #FFFFFF;
+
+
+/* photo_5296464330272481435_y 1 */
+
+position: absolute;
+width: 320px;
+height: 480px;
+left: 0px;
+top: -40px;
+
+background: url(photo_5296464330272481435_y.jpg);
+
+
+/* Group 9 */
+
+position: absolute;
+width: 193px;
+height: 148px;
+left: 57px;
+top: 34px;
+
+
+
+/* Марина */
+
+position: absolute;
+width: 148px;
+height: 60px;
+left: 57px;
+top: 34px;
+
+font-family: 'Great Vibes';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 60px;
+/* identical to box height */
+
+color: #B10808;
+
+
+
+/* и */
+
+position: absolute;
+width: 18px;
+height: 60px;
+left: 220px;
+top: 50px;
+
+font-family: 'Great Vibes';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 60px;
+/* identical to box height */
+
+color: #B10808;
+
+
+
+/* Владислав */
+
+position: absolute;
+width: 181px;
+height: 60px;
+left: 69px;
+top: 91px;
+
+font-family: 'Great Vibes';
+font-style: normal;
+font-weight: 400;
+font-size: 48px;
+line-height: 60px;
+/* identical to box height */
+
+color: #B10808;
+
+
+
+/* 22.08.2026 */
+
+position: absolute;
+width: 91px;
+height: 31px;
+left: 114px;
+top: 151px;
+
+font-family: 'Instrument Serif';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 31px;
+
+color: #B10808;
+
+
+
+/* С любовью, навсегда... */
+
+position: absolute;
+width: 105px;
+height: 19px;
+left: 107px;
+top: 368px;
+
+font-family: 'Great Vibes';
+font-style: normal;
+font-weight: 400;
+font-size: 15px;
+line-height: 19px;
+/* identical to box height */
+
+color: #B10808;
+
