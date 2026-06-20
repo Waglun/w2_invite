@@ -206,11 +206,20 @@ body {
   overflow: hidden;
 }
 
+/*.dresscode__bg {*/
+/*  position: absolute;*/
+/*  inset: 0;*/
+/*  background: url("assets/image1_7180_2.png") center / cover no-repeat;*/
+/*  z-index: 0;*/
+/*}*/
+
 .dresscode__bg {
   position: absolute;
-  inset: 0;
-  background: url("assets/image1_7180_2.png") center / cover no-repeat;
-  z-index: 0;
+  inset: -40px -52px;
+  /*background: url("assets/image1_7180_2.png") center / cover no-repeat;*/
+  background: var(--red-dark);
+  color: var(--cream);
+  /*filter: brightness(0.72);*/
 }
 
 .dresscode .card {
